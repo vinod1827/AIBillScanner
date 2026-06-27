@@ -1,0 +1,29 @@
+# Built variants
+/build
+/app/build
+
+# IDE
+.idea
+*.iml
+.DS_Store
+
+# Local configuration
+local.properties
+
+# Gradle
+.gradle
+/gradle/
+!/gradle/wrapper/
+!/gradle/libs.versions.toml
+
+# Android Studio
+/captures
+
+# External Native Build
+.externalNativeBuild
+.cxx
+
+# System files
+*.swp
+*~
+.DS_Store

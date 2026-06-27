@@ -1,0 +1,4 @@
+<resources>
+
+    <style name="Theme.AIBillScanner" parent="Theme.MaterialComponents.Light" />
+</resources>
